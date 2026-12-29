@@ -121,6 +121,10 @@ Of the 625 cancelled orders, six recorded customer delivery timestamps.
 - All six orders had recorded payment approvals.
 - All six followed the expected chronological sequence of purchase, approval and recorded customer delivery.
 - Five of the six orders were purchased between 3 and 9 October 2016.
+- Five orders were recorded earlier than estimated.
+- One order was recorded as delivered 12 days late.
+
+The findings suggest that delivery delays were unlikely to be a common explanation for these cancellations. 
 
 The concentration of anomalies during the early period of the dataset could point to potential data recording issue. 
 
@@ -130,6 +134,9 @@ Hence, the records will be retained in the raw dataset and included in cancellat
    
 ### 5.7 Duplicate Order ID Analysis 
 
+The order table was checked for duplicate order IDs to verify the uniqueness of individual transactions. 
+
+All
 ### 5.8 Referential Integrity Checks
 
 ## Exploratory Data Analysis
